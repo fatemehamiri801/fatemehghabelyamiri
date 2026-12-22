@@ -202,3 +202,9 @@ box-shadow:0 30px 70px #000b}
 .mail[open] .note{animation:letter 1s 1.5s cubic-bezier(.2,.8,.2,1) both}
 @keyframes letter{from{opacity:0;transform:perspective(900px) translateY(3rem) rotateX(-35deg) scale(.85)}}
 @media(prefers-reduced-motion:reduce){.mail[open] .note{animation:none}}
+
+.hbtns{grid-template-columns:min(100%,19rem);justify-content:center}
+.hbtns .btn{height:3.9rem;font-weight:700;font-size:1.25rem}
+.ftools{margin:0 0 1.8rem}
+.ftools .mailbtn{font:500 .95rem/2 Vazirmatn,Tahoma,sans-serif;color:inherit;background:transparent;border:1px solid #fff5;border-radius:3rem;padding:.4rem 1.4rem;cursor:pointer}
+.ftools .mailbtn:hover{background:#ffffff14}
