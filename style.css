@@ -137,3 +137,37 @@ footer .fbook .links a:hover{color:#2b1d24;border-color:var(--t);background:#fff
 .fbook summary:hover .fcover{translate:none;rotate:none;filter:brightness(1.15)}
 footer>p[lang=en]{margin-bottom:2.5rem;line-height:1.9}
 .fbook{margin-top:0}
+
+.hbtns{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;align-items:center}
+.mailbtn{display:inline-flex;align-items:center;gap:.6rem;cursor:pointer;font:inherit;border:0}
+.mini{width:1.5rem;height:1rem;border-radius:2px;background:linear-gradient(to bottom right,transparent 49%,#8a2f45 50%,transparent 58%) left/50% 100% no-repeat,linear-gradient(to bottom left,transparent 49%,#8a2f45 50%,transparent 58%) right/50% 100% no-repeat,#fbf3e4;animation:wig 4s infinite}
+@keyframes wig{86%,100%{rotate:0deg}89%,95%{rotate:-9deg}92%{rotate:9deg}}
+.mail{border:0;padding:1rem;background:transparent;width:min(32rem,100%);max-width:100%;max-height:100dvh;margin:auto;overflow:auto;direction:rtl}
+.mail::backdrop{background:rgba(8,9,24,.82)}
+.note{background:linear-gradient(170deg,#fdf7ea,#eeddc0);color:#2b1d24;font:1.15rem/1.9 Amiri,serif;text-align:center;padding:1rem 1.5rem 1.8rem;border-radius:4px;box-shadow:0 20px 60px #0008}
+.mail[open] .note{animation:unfold .9s 2s both}
+.note h2{color:#8a2f45;margin:.3rem 0 1rem}
+.note p{margin:.8rem 0}
+.note a{display:inline-block;background:#8a2f45;color:#fff;padding:.4rem 1.4rem;border-radius:2rem;text-decoration:none;font-weight:700}
+.note a.all{background:none;color:#8a2f45;text-decoration:underline;padding:0}
+.note .sign{text-align:left;font-weight:700;font-size:1.5rem;color:#8a2f45;margin-bottom:0}
+.shut{display:block;margin-inline-start:auto;background:none;border:0;color:#6b4a52;font:.9rem Vazirmatn,sans-serif;cursor:pointer;padding:.4rem}
+.env{position:fixed;left:50%;top:50%;width:min(18rem,80vw);aspect-ratio:3/2;translate:-50% -50%;perspective:700px;pointer-events:none;opacity:0;z-index:2}
+.env i{position:absolute;inset:0;font-style:normal}
+.env .back{background:#b98d62}
+.env .peek{inset:8% 6%;background:#fdf7ea}
+.env .front{background:#d9b48a;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%)}
+.env .flap{background:#c89f74;clip-path:polygon(0 0,100% 0,50% 58%);transform-origin:top}
+.env .seal{inset:auto;left:calc(50% - 1.5rem);top:calc(56% - 1.5rem);width:3rem;height:3rem;border-radius:50%;background:#8a2f45;color:#f6d9a8;display:grid;place-items:center;font:700 1.4rem Amiri,serif;box-shadow:0 2px 6px #0006}
+.mail[open] .env{animation:env 2.3s both}
+.mail[open] .seal{animation:seal .4s .4s both}
+.mail[open] .flap{animation:flap .6s .7s both}
+.mail[open] .peek{animation:peek .8s 1.2s both}
+@keyframes env{0%{opacity:0;scale:.6}15%,80%{opacity:1;scale:1}100%{opacity:0;translate:-50% 10%}}
+@keyframes seal{to{opacity:0;scale:1.6}}
+@keyframes flap{50%{z-index:0}to{transform:rotateX(180deg);z-index:-1}}
+@keyframes peek{to{transform:translateY(-55%)}}
+@keyframes unfold{from{opacity:0;clip-path:inset(45% 0)}to{opacity:1;clip-path:inset(-10%)}}
+@media(prefers-reduced-motion:reduce){.mail[open] .note,.mini{animation:none}.env{display:none}}
+.hbtns{gap:.5rem}.hbtns .btn{padding-inline:1.1rem;white-space:nowrap}
+.c-tg{--t:#54b3e8!important}.fbook[open] .links a:last-child{grid-column:auto}
