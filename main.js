@@ -15,3 +15,11 @@ b.parentElement.addEventListener('pointerleave',()=>b.removeAttribute('style'))}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const k=e.target.dataset.c;
 if(k){const[bg,,l]=k.split('|');root.style.setProperty('--bg',bg);col=l}else{root.style.removeProperty('--bg');col='#ffd98a'}if(still)draw()}),{threshold:.45});
 document.querySelectorAll('.world[data-c],.hero').forEach(s=>io.observe(s));
+const scrollBox=document.querySelector('.scroll');
+if(scrollBox){
+const paper=scrollBox.querySelector('.paper');
+scrollBox.addEventListener('toggle',()=>{if(scrollBox.open&&!still)paper.animate([{height:'0px'},{height:paper.scrollHeight+'px'}],{duration:1100,easing:'cubic-bezier(.3,.7,.2,1)'})});
+const openScroll=()=>{scrollBox.open=true};
+document.querySelectorAll('a[href="#about"]').forEach(a=>a.addEventListener('click',openScroll));
+if(location.hash==='#about')openScroll();
+}

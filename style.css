@@ -25,3 +25,115 @@ dl{margin-top:2rem;border-top:1px solid #fff3}dl div{display:flex;justify-conten
 footer{text-align:center;padding:2rem;opacity:.7;font-size:.9rem}
 @media(max-width:760px){.world{grid-template-columns:minmax(0,1fr);gap:2.5rem;padding-top:3rem}.world>.book{width:66%;margin:auto}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* ===== طراحی تازه: طاق، طلاکوب و آسمان شب ===== */
+::selection{background:var(--b);color:#111}
+body{background-image:radial-gradient(90rem 45rem at 50% -10%,color-mix(in srgb,var(--a) 22%,transparent),transparent 65%);background-attachment:fixed}
+.hero{padding-top:4rem}
+.hero h1,.world h1,.world h2,.about h2{background:linear-gradient(100deg,var(--b),#fff 35%,var(--a) 70%,var(--b));-webkit-background-clip:text;background-clip:text;color:transparent;padding-block:.1em;filter:drop-shadow(0 4px 24px color-mix(in srgb,var(--a) 45%,transparent))}
+.hero>p[lang=en]{color:var(--b);font-size:1.2rem;letter-spacing:.08em}
+.hook{font:700 1.75rem/1.9 Amiri,serif}
+/* کتاب زیر طاق */
+.world>.book{padding:4.5rem 1.1rem 1.1rem;border-radius:50% 50% 14px 14px/28% 28% 14px 14px;border:1px solid var(--b);outline:1px solid color-mix(in srgb,var(--b) 35%,transparent);outline-offset:10px;background:linear-gradient(color-mix(in srgb,var(--a) 28%,transparent),#0006);box-shadow:0 0 70px color-mix(in srgb,var(--a) 35%,transparent),0 30px 60px #000a}
+.world>.book::after{border-radius:inherit}
+.book img{border-radius:4px}
+.world>.book img{box-shadow:0 16px 30px #000b}
+.shelf{padding-bottom:1.2rem;border-bottom:2px solid;border-image:linear-gradient(90deg,transparent,var(--b),transparent) 1}
+.shelf a:hover{translate:0 -1.8rem}.shelf a{transition:translate .3s}
+/* دکمه‌ها */
+.btn,.more a{position:relative;overflow:hidden;background:linear-gradient(120deg,var(--b),var(--a));color:#160b0c;border-radius:3rem;padding:.7rem 2rem;font:500 1rem/2 Vazirmatn,Tahoma,sans-serif;text-decoration:none;box-shadow:inset 0 0 0 1px #fff8,0 8px 28px color-mix(in srgb,var(--a) 45%,transparent);transition:transform .25s,box-shadow .25s}
+.btn::after,.more a::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 30%,#fffa 50%,transparent 70%);translate:-120% 0;transition:translate .6s}
+.btn:hover,.more a:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 1px #fff,0 14px 36px color-mix(in srgb,var(--a) 65%,transparent)}
+.btn:hover::after,.more a:hover::after{translate:120% 0}
+/* سربرگ صفحه‌ی کتاب */
+.top{position:sticky;top:.8rem;z-index:5;width:max-content;max-width:92%;margin:.8rem auto;padding:.4rem 2rem;border-radius:3rem;background:#0008;backdrop-filter:blur(12px);border:1px solid color-mix(in srgb,var(--b) 45%,transparent);color:var(--b)}
+.more{flex-wrap:wrap;gap:1rem}
+/* مشخصات و درباره‌ی من */
+dl{border:1px solid color-mix(in srgb,var(--b) 35%,transparent);border-radius:1rem;padding:.6rem 1.2rem;background:#ffffff0a}
+dl div:last-child{border:0}
+.about{max-width:44rem;margin:5rem auto;padding:3.5rem clamp(1.4rem,6vw,4rem);background:linear-gradient(160deg,#fbf3e4,#eeddc0);color:#2b1d24;border-radius:14rem 14rem 1rem 1rem/7rem 7rem 1rem 1rem;box-shadow:inset 0 0 0 8px #fbf3e4,inset 0 0 0 9px #a8763f,0 30px 80px #0009;font-family:Amiri,serif;font-size:1.25rem;line-height:2.3}
+.about h2{text-align:center;background:none;color:#8a2f45;filter:none}
+.about p:last-child{text-align:center;font-weight:700;color:#8a2f45;margin-top:2rem}
+@media(max-width:860px){.about{margin-inline:.8rem}}
+/* پانویس */
+footer{opacity:1;margin-top:4rem;padding:3rem 1rem 2rem;background:linear-gradient(transparent,#0009);border-top:2px solid;border-image:linear-gradient(90deg,transparent,var(--b),transparent) 1}
+footer .links{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;max-width:56rem;margin:1.5rem auto}
+footer .links a{padding:.45rem 1.3rem;border:1px solid color-mix(in srgb,var(--b) 50%,transparent);border-radius:3rem;text-decoration:none;background:#ffffff0d;transition:background .25s,color .25s,transform .25s}
+footer .links a:hover{background:var(--b);color:#160b0c;transform:translateY(-3px)}
+
+/* ===== کارت‌های فوتر ===== */
+footer h2{font-size:2rem;color:var(--b)}
+footer .links{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem;max-width:46rem;margin:1.5rem auto 2.5rem;text-align:right}
+footer .links a{grid-column:span 2;display:flex;align-items:center;gap:.9rem;min-width:0;padding:1.1rem;color:#f7f1ea;border-radius:1.2rem;border:1px solid color-mix(in srgb,var(--b) 30%,transparent);background:linear-gradient(145deg,#ffffff17,#ffffff05);box-shadow:0 10px 30px #0006;--t:var(--b)}
+footer .links a:nth-child(-n+2){grid-column:span 3}
+footer .links a:hover{color:#fff;background:linear-gradient(145deg,color-mix(in srgb,var(--t) 30%,transparent),#ffffff08);border-color:var(--t);transform:translateY(-5px);box-shadow:0 16px 40px color-mix(in srgb,var(--t) 40%,transparent)}
+footer .links i{flex:none;display:grid;place-items:center;width:3rem;height:3rem;border-radius:50% 50% .8rem .8rem;background:var(--t);color:#170c10}
+footer .links .c-inst i{background:linear-gradient(45deg,#feda75,#fa7e1e 30%,#d62976 60%,#962fbf);color:#fff}
+.c-inst{--t:#e1548f!important}.c-mail{--t:#7fd6e0!important}.c-taag{--t:#f2a1ae!important}.c-good{--t:#ffd98a!important}.c-keta{--t:#e8953f!important}
+footer .links svg{width:1.5rem;height:1.5rem;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+footer .links span{min-width:0}footer .links b{display:block;font-weight:500;font-size:1.05rem}
+footer .links small{display:block;opacity:.75;overflow-wrap:anywhere;line-height:1.6}
+@media(max-width:640px){footer .links a,footer .links a:nth-child(-n+2){grid-column:1/-1}}
+
+/* جلد همیشه پایین‌تر از قوس طاق می‌ماند: فاصله‌ی بالا بیشتر از ارتفاع قوس است */
+.world>.book{border-radius:50% 50% 14px 14px/6rem 6rem 14px 14px;padding:6.5rem 1rem 1rem}
+@media(max-width:760px){.world>.book{width:78%;max-width:320px}}
+
+/* ===== طومار «درباره‌ی من» ===== */
+.about{position:relative;padding:1.2rem clamp(1.2rem,5vw,3.5rem);border-radius:0;box-shadow:0 30px 70px #0009;background:linear-gradient(90deg,#d9bd8c,#fbf3e4 12%,#fbf3e4 88%,#d9bd8c)}
+.about::before,.about::after{content:"";position:absolute;left:-.9rem;right:-.9rem;height:1.9rem;border-radius:1rem;background:linear-gradient(#f0d9a8,#a8763f 55%,#4e3018);box-shadow:0 8px 18px #0008}
+.about::before{top:-1rem}.about::after{bottom:-1rem}
+.scroll summary{list-style:none;cursor:pointer;text-align:center;padding:1.5rem 0}
+.scroll summary::-webkit-details-marker{display:none}
+.scroll summary h2{margin:0 0 .8rem}
+.cta{display:inline-block;padding:.5rem 1.8rem;border-radius:3rem;background:#8a2f45;color:#fff8ea;font:500 1rem/2 Vazirmatn,Tahoma,sans-serif;animation:beat 1.8s ease-in-out infinite}
+.scroll summary:hover .cta{background:#a93a55}
+.scroll summary:focus-visible{outline:3px solid #8a2f45}
+.scroll .on,.scroll[open] .off{display:none}
+.scroll[open] .on{display:inline-block;animation:none}
+.paper{overflow:hidden;padding-bottom:1rem}
+@keyframes beat{50%{transform:scale(1.07);box-shadow:0 0 0 .6rem #8a2f4525}}
+@media(prefers-reduced-motion:reduce){.cta{animation:none}}
+
+.portrait{display:block;width:min(100%,21rem);height:auto;margin:0 auto 2rem;border-radius:50%;border:2px solid #a8763f;outline:1px solid #a8763f88;outline-offset:8px;box-shadow:0 14px 34px #4e301855}
+.paper{padding-top:.8rem}
+
+/* ===== کتابخانه ===== */
+.library{max-width:46rem;margin:4rem auto;padding:0 1rem;text-align:center}
+.row{display:flex;justify-content:center;align-items:flex-end;gap:.3rem;height:21rem;padding:0 .8rem;border:.8rem solid #5a371e;border-bottom-width:1.4rem;border-radius:.6rem;background:linear-gradient(#1c100a,#3a2314);box-shadow:inset 0 14px 30px #000c,0 24px 50px #000a}
+.row i{flex:0 1 2.4rem;height:var(--h);border-radius:.25rem .25rem 0 0;background:linear-gradient(90deg,#0006,#fff2 40%,#0005),var(--c);border-block:6px double #e8c57a99}
+.cover{flex:0 0 13rem;height:94%;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:1.8rem 1rem 1.2rem;margin-inline:.4rem;text-decoration:none;border-radius:.4rem;border-right:.7rem solid #4f1b25;background:#7a2e3a;color:#ffe3a0;box-shadow:inset 0 0 0 .5rem #7a2e3a,inset 0 0 0 .6rem #e8c57a,0 0 36px #ffd98a66;transition:translate .3s,box-shadow .3s}
+.cover strong{font:400 1.75rem/1.8 Lalezar,Vazirmatn,sans-serif}
+.cover span{padding:.45rem 1.4rem;border-radius:2rem;background:#ffe3a0;color:#3b1420;font-weight:500;font-size:1rem}
+.cover:hover,.cover:focus-visible{translate:0 -1rem;box-shadow:inset 0 0 0 .5rem #7a2e3a,inset 0 0 0 .6rem #fff0c4,0 0 55px #ffd98aaa}
+@media(max-width:640px){.row{gap:.15rem;padding:0 .3rem}.row i:nth-of-type(n+7),.row i:nth-of-type(-n+2){display:none}.cover{flex-basis:11.5rem}}
+footer .links a{grid-column:span 3}
+@media(max-width:640px){footer .links a{grid-column:1/-1}}
+
+
+/* ===== کتاب فوتر ===== */
+.fbook{margin:0 auto 2.5rem;max-width:42rem}
+.fbook summary{list-style:none;cursor:pointer}.fbook summary::-webkit-details-marker{display:none}
+.fcover{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.6rem;width:14rem;height:18rem;margin:auto;padding:1.2rem;border-radius:.4rem;border-right:.9rem solid #4f1b25;background:#7a2e3a;color:#ffe3a0;box-shadow:inset 0 0 0 .5rem #7a2e3a,inset 0 0 0 .6rem #e8c57a,8px 8px 0 #ead9b5,0 22px 45px #000a;transition:translate .3s,rotate .3s}
+.fcover b{font:400 2rem/1.6 Lalezar,sans-serif}
+.fcover span{padding:.4rem .8rem;border-radius:2rem;background:#ffe3a0;color:#3b1420;font-size:.85rem;font-weight:500}
+.fbook summary:hover .fcover{translate:0 -.6rem;rotate:-2deg}
+.fclose,.fbook[open] .fcover{display:none}
+.fbook[open] .fclose{display:inline-block;padding:.3rem 1.8rem;border:1px solid var(--b);border-radius:2rem}
+.fbook[open] .links{grid-template-columns:1fr 1fr;margin:1rem auto 0;padding:1.6rem;gap:1.6rem 3rem;border:.6rem solid #7a2e3a;border-radius:.8rem;background:linear-gradient(90deg,#fbf3e4 44%,#c9ab7c 50%,#fbf3e4 56%);box-shadow:0 24px 50px #000a;animation:bookopen .8s ease-out}
+footer .fbook .links a{grid-column:auto;color:#2b1d24;background:#fffaf0;border-color:#a8763f55;box-shadow:0 4px 14px #4e301822}
+footer .fbook .links a:hover{color:#2b1d24;border-color:var(--t);background:#fff}
+@keyframes bookopen{from{opacity:0;transform:perspective(900px) rotateX(-40deg) scale(.6)}}
+@media(max-width:640px){.fbook[open] .links{grid-template-columns:1fr;gap:.8rem;padding:1rem;background:#fbf3e4}}
+@media(prefers-reduced-motion:reduce){.fbook[open] .links{animation:none}}
+
+.cover.taq{background:#1f4e56;border-right-color:#10333a;box-shadow:inset 0 0 0 .5rem #1f4e56,inset 0 0 0 .6rem #e8c57a,0 0 36px #7fd6e066}
+.cover.taq:hover,.cover.taq:focus-visible{box-shadow:inset 0 0 0 .5rem #1f4e56,inset 0 0 0 .6rem #fff0c4,0 0 55px #7fd6e0aa}
+.cover{flex:0 1 12rem;min-width:0}
+.row i{flex-basis:1.8rem}
+.fbook[open] .links a:last-child{grid-column:1/-1}
+@media(max-width:640px){.row i{display:none}.row{gap:.6rem;padding:0 .5rem}.cover{flex:1 1 0;margin:0;padding:1.4rem .6rem 1rem}.cover strong{font-size:1.35rem}.cover span{font-size:.85rem;padding:.35rem .8rem}}
+
+/* کتاب فوتر ثابت است و روی متن انگلیسی نمی‌افتد */
+.fbook summary:hover .fcover{translate:none;rotate:none;filter:brightness(1.15)}
+footer>p[lang=en]{margin-bottom:2.5rem;line-height:1.9}
+.fbook{margin-top:0}
