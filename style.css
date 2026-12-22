@@ -171,3 +171,4 @@ footer>p[lang=en]{margin-bottom:2.5rem;line-height:1.9}
 @media(prefers-reduced-motion:reduce){.mail[open] .note,.mini{animation:none}.env{display:none}}
 .hbtns{gap:.5rem}.hbtns .btn{padding-inline:1.1rem;white-space:nowrap}
 .c-tg{--t:#54b3e8!important}.fbook[open] .links a:last-child{grid-column:auto}
+.note a.all{border:2px solid #8a2f45;padding:.35rem 1.4rem;text-decoration:none;margin-bottom:.5rem}
